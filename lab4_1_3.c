@@ -2,20 +2,15 @@
 #include <string.h>
 
 int main() {
-	char str1[100];  // First string
-	char str2[100];  // Second string
+	char str1[100];  
+	char str2[100]; 
 
     
         scanf("%s", str1);
     scanf("%s", str2);
 
-    // Compare the strings using built-in strcmp()
     int result = strcmp(str1, str2);
 
-    
-    //Type your content here
-    
-    
     
     
 	if (result == 0) {
