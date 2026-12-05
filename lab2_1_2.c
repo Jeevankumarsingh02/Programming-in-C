@@ -3,7 +3,6 @@
 int main() {
 	int x, y, num;
 	
-	// Input the values of x, y, and num
 	printf("lower bound(x): ");
 	scanf("%d",&x);
 	
