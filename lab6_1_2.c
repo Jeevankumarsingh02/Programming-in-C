@@ -1,18 +1,15 @@
 #include <stdio.h>
 
-// Define a simple structure for Student
 struct Student {
 	char name[50];
 	float marks1, marks2, marks3, marks4, marks5;
 	float cgpa;
 };
 
-// Function to calculate CGPA
 float getCGPA(float marks1, float marks2, float marks3, float marks4, float marks5  ) {
      return (marks1 + marks2 + marks3 + marks4 + marks5) / 100.0f;
 }
 
-// Function to print class based on CGPA
 void printClass(  float cgpa   ) {
 	if (cgpa >= 4.50f) {
         printf("Class: First Class\n");
